@@ -138,3 +138,71 @@ body.touch #trickPop { top: 26%; } body.touch #trickPop .tpName { font-size: 18p
 body:has(#airMeter:not(.hidden)) #trailTag { top: 108px; }
 body.touch:has(#wheelieBar:not(.hidden)) #trailTag { top: 96px; }
 body.touch:has(#airMeter:not(.hidden)) #trailTag { top: 124px; }
+
+/* Round 9: the race meeting (title button, race name on the HUD, programme / result / podium screens) */
+#meetBtn { background: #2fa84f; color: #fff; }
+#meetBtn.alt { background: #e8ecf2; color: #111; }
+#raceName { display: none; font-size: 13px; font-weight: 900; letter-spacing: 1px; color: #ff9a4d; }
+body.meet #raceName { display: block; }
+.pRow.pGap { justify-content: center; color: #b8c0cc; padding: 0; line-height: 0.8; }
+#meet { gap: 10px; }
+#meet h2 { font-size: 40px; }
+#meetSub { max-width: 760px; }
+#meetBody { display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: 100%; }
+.mRaces { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.mRace { background: rgba(255,255,255,0.06); border-radius: 8px; padding: 6px 12px; min-width: 150px; text-align: center; border: 2px solid transparent; }
+.mRace.next { border-color: #f2c200; }
+.mRace.done { opacity: 0.7; }
+.mRace .mRn { display: block; font-weight: 900; font-size: 15px; letter-spacing: 1px; }
+.mRace .mRl { display: block; font-size: 11px; color: #b8c0cc; font-weight: 700; }
+.mRace .mRw { display: block; font-size: 11px; color: #ffcf33; font-weight: 800; min-height: 13px; }
+.mCols { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.mCol { background: rgba(255,255,255,0.05); border-radius: 8px; padding: 6px 10px; min-width: 230px; }
+.mColH { font-size: 12px; font-weight: 900; letter-spacing: 1px; color: #f2c200; margin-bottom: 3px; }
+.mCol.in .mColH { color: #7dff9a; } .mCol.out .mColH { color: #ff8070; } .mCol.lcq .mColH { color: #ffcf33; }
+.mRow { font-size: 14px; font-weight: 700; padding: 1px 4px; white-space: nowrap; }
+.mRow.me, .mTable tr.me td, .mRest .me { background: rgba(242,194,0,0.22); border-radius: 4px; }
+.mNo { display: inline-block; min-width: 30px; color: #b8c0cc; font-size: 12px; font-variant-numeric: tabular-nums; }
+.mStyle { font-size: 9px; font-weight: 900; letter-spacing: 0.5px; color: #9fb4ff; border: 1px solid rgba(159,180,255,0.5); border-radius: 3px; padding: 0 3px; vertical-align: 1px; }
+.mTable { border-collapse: collapse; font-size: 15px; }
+.mTable th { color: #f2c200; font-size: 11px; letter-spacing: 1px; text-align: left; padding: 3px 10px; }
+.mTable td { padding: 3px 10px; font-weight: 700; font-variant-numeric: tabular-nums; border-top: 1px solid rgba(255,255,255,0.1); white-space: nowrap; }
+.mTable.small { font-size: 13px; }
+.mIn { color: #7dff9a; } .mLcq { color: #ffcf33; } .mOut { color: #ff8070; }
+.mOpts { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.podium { display: flex; align-items: flex-end; justify-content: center; gap: 10px; margin-top: 6px; }
+.pod { width: 170px; text-align: center; }
+.podName { font-size: 16px; font-weight: 900; white-space: nowrap; }
+.podNo { font-size: 12px; color: #b8c0cc; font-weight: 700; }
+.podPts { font-size: 14px; color: #ffcf33; font-weight: 900; margin: 2px 0 4px; }
+.podBlock { background: linear-gradient(#e8ecf2, #9aa1a9); color: #111; font-size: 34px; font-weight: 900; font-style: italic; border-top: 8px solid #fff; border-radius: 6px 6px 0 0; display: flex; align-items: center; justify-content: center; }
+.pod.p1 .podBlock { height: 110px; background: linear-gradient(#ffe27a, #d6a92a); }
+.pod.p2 .podBlock { height: 80px; }
+.pod.p3 .podBlock { height: 60px; background: linear-gradient(#f0c39a, #b07a4a); }
+.pod.me .podName { color: #ffcf33; }
+.mRest { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: center; max-width: 720px; font-size: 13px; font-weight: 700; color: #d8dde6; }
+.mRest span { padding: 1px 4px; }
+body.touch #meet { justify-content: flex-start; padding: 10px; gap: 6px; }
+body.touch #meet h2 { font-size: 24px; }
+body.touch #meetSub { font-size: 12px; }
+body.touch .mRace { min-width: 0; padding: 3px 8px; } body.touch .mRace .mRn { font-size: 12px; }
+body.touch .mCol { min-width: 0; padding: 4px 8px; } body.touch .mRow { font-size: 11px; } body.touch .mColH { font-size: 10px; }
+body.touch .mTable { font-size: 11px; } body.touch .mTable td, body.touch .mTable th { padding: 2px 6px; }
+body.touch .pod { width: 120px; } body.touch .podName { font-size: 12px; } body.touch .podBlock { font-size: 24px; }
+body.touch .pod.p1 .podBlock { height: 70px; } body.touch .pod.p2 .podBlock { height: 50px; } body.touch .pod.p3 .podBlock { height: 38px; }
+body.touch #raceName { font-size: 10px; }
+/* (Round 9) phones: three mode buttons in one row, and the title starts at the top (a centred screen taller than the
+   phone would cut its top off) */
+body.touch #title { justify-content: flex-start; }
+body.touch #title .modeRow { gap: 8px; flex-wrap: nowrap; }
+body.touch #title .modeRow .goBtn { font-size: 16px; padding: 8px 14px; }
+body.touch #title .modeRow .goBtn small { font-size: 10px; }
+/* (Round 9) phones: podium and standings side by side so the buttons stay on screen without scrolling */
+.podWrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+body.touch .podWrap { flex-direction: row; align-items: flex-end; gap: 18px; }
+body.touch .podWrap .mRest { max-width: 320px; }
+/* (Round 9) phones: the programme fits one screen, buttons included */
+body.touch .mRow { padding: 0 4px; line-height: 1.25; }
+body.touch .mRace .mRw { min-height: 0; font-size: 10px; } body.touch .mRace .mRl { font-size: 10px; }
+body.touch .mOpts .smallBtn { padding: 5px 10px; font-size: 11px; }
+body.touch #meetBody { gap: 6px; }

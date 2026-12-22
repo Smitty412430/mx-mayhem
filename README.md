@@ -2,7 +2,8 @@
 
 **Motocross Mayhem**: a small motocross game that runs in your web browser. No install, no account, nothing to download.
 
-- **Race:** you and four computer riders, one gate drop, three laps of a dirt track with tables, doubles, step-ups, whoops and berms.
+- **Quick race:** you and four computer riders, one gate drop, three laps of a dirt track with tables, doubles, step-ups, whoops and berms.
+- **Meeting:** a race meeting against a roster of nineteen made-up riders, ten on the gate (eight on phones). Two heats; the top four in each go straight to the main event, the next five get one more go in the last chance race, and its top two join them. Main event points: 25, 22, 20, 18, 16, 15, 14, 13, 12, 11. A results screen after every race, the programme between them, a podium at the end. On the first screen you can set the laps (heats 2, main 3 to start with) or pick a three-round championship with the points carried over. Every rider has a style: holeshot riders get off the gate quickly, whoops riders fly through the whoops, jumpers rarely land rough, steady riders hardly make mistakes, and chargers pass hard but get scrappy.
 - **Free ride:** an open park with a central plaza and six trails off it (beginner line, rhythm lane, whoops and berms, big tables, big air and cross-country). No clock, no laps. Ride anywhere inside the fence.
 
 The landing meter shows how well you're lined up for the landing. In the air, left and right only lean and whip the bike; your line is set at the lip. Land square to the slope with the bike straight. Fences and trees are solid.
@@ -27,7 +28,8 @@ The landing meter shows how well you're lined up for the landing. In the air, le
 | Camera (chase, rider, trackside) | C | Y | CAMERA |
 | Pause | P | Start | PAUSE |
 | Restart the race / free ride: back to the plaza, facing the next trail | R | X | PLAZA (free ride) |
-| Title screen: race / free ride | Enter / F | A / B | tap |
+| Title screen: quick race / meeting / free ride | Enter / M / F | A / X / B | tap |
+| Meeting screens: carry on | Enter | A | the big button |
 | Pause menu: back to the title | M | B | BACK TO MENU |
 | Sound on / off, engine sound (two-stroke or four-stroke), graphics level | N, V, G | - | buttons on the title and pause screens |
 

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>MX Mayhem</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=20261222b">
+<link rel="stylesheet" href="style.css?v=20261222c">
 </head>
 <body>
 <canvas id="game"></canvas>
@@ -14,7 +14,7 @@
 <div id="tags"></div>
 <div id="hud" class="hidden">
   <div id="posTable"></div>
-  <div id="lapBox"><div id="posText">P1 / 5</div><div id="lapText">LAP 1/3</div><div id="timer">0:00.00</div></div>
+  <div id="lapBox"><div id="raceName"></div><div id="posText">P1 / 5</div><div id="lapText">LAP 1/3</div><div id="timer">0:00.00</div></div>
   <div id="meters"><div id="speed"><span id="speedNum">0</span><span class="unit">km/h</span></div></div>
   <div id="airMeter" class="hidden"><div class="airLab">LANDING ANGLE</div><div class="airBar"><div id="airMark"></div></div><div id="airHint"></div><div id="airSide"></div></div>
   <div id="landTag" class="hidden"></div>
@@ -34,7 +34,7 @@
 <div id="title" class="screen hidden">
   <div class="logo" aria-label="MX Mayhem"><div class="logoMain"><span class="lmx">MX</span><span class="lmy">MAYHEM</span></div><div class="logoSub">MOTOCROSS MAYHEM</div></div>
   <p id="modeTip" class="sub"></p>
-  <div class="modeRow"><button type="button" id="startBtn" class="goBtn">RACE <small>(Enter / A / tap)</small></button><button type="button" id="freeBtn" class="goBtn">FREE RIDE <small>(F / B / tap)</small></button></div>
+  <div class="modeRow"><button type="button" id="startBtn" class="goBtn">QUICK RACE <small>(Enter / A / tap)</small></button><button type="button" id="meetBtn" class="goBtn">MEETING <small>(M / X / tap)</small></button><button type="button" id="freeBtn" class="goBtn">FREE RIDE <small>(F / B / tap)</small></button></div>
   <table class="keys">
     <tr><th></th><th>KEYBOARD</th><th>CONTROLLER</th><th>PHONE</th></tr>
     <tr><td>Throttle</td><td>W</td><td>RT</td><td>THROTTLE pad</td></tr>
@@ -47,13 +47,17 @@
     <tr><td>Scrub (hold at take-off)</td><td>Space</td><td>A or RB</td><td>-</td></tr>
     <tr><td>Camera (chase, rider, trackside) / pause / restart</td><td>C / P / R</td><td>Y / Start / X</td><td>buttons</td></tr>
     <tr><td>Free ride: back to the plaza, facing the next trail</td><td>R</td><td>X</td><td>PLAZA</td></tr>
+    <tr><td>Title: quick race / meeting / free ride; meeting screens: carry on</td><td>Enter / M / F; Enter</td><td>A / X / B; A</td><td>buttons</td></tr>
   </table>
+  <p class="tip">Meeting: two heats, a last chance race, then the main event for points (25, 22, 20 ... 11). The top of each heat go straight to the main; the next ones get one more go in the last chance.</p>
   <p class="tip">Your line is set at the lip: in the air, left / right only lean and whip the bike, they never move it. Land lined up with the slope and with the bike straight (let go and it straightens itself). Fences are solid. Wheelies: pin the throttle in a low gear and lean back, then feather it to stay in the green. Free ride tricks: off a big jump keep leaning back past upright for a backflip, let go as it comes round; take the hand back before you land.</p>
   <div class="sndRow"><button type="button" class="smallBtn engBtn"></button><button type="button" class="smallBtn sndBtn"></button></div>
   <div id="qualTag"></div>
 </div>
 <div id="pause" class="screen hidden"><h2>PAUSED</h2><button type="button" id="resumeBtn" class="goBtn">CARRY ON <small>(P / Enter)</small></button><button type="button" id="menuBtn" class="smallBtn menuBtn">BACK TO MENU (M / B)</button><div class="sndRow"><button type="button" class="smallBtn engBtn"></button><button type="button" class="smallBtn sndBtn"></button></div><p class="sub">R restarts the race (free ride: back to the plaza) &middot; N sound on / off &middot; V engine sound &middot; G graphics</p></div>
+<!-- Round 9: the race meeting's screens (programme, results, podium): filled in by src/main.js -->
+<div id="meet" class="screen hidden"><h2 id="meetH"></h2><p id="meetSub" class="sub"></p><div id="meetBody"></div><div class="modeRow"><button type="button" id="meetGo" class="goBtn">CONTINUE</button><button type="button" id="meetMenu" class="smallBtn menuBtn">BACK TO MENU</button></div></div>
 <div id="result" class="screen hidden"><h2>RESULT</h2><table id="resTable"></table><p id="resSub" class="sub"></p><button type="button" id="againBtn" class="goBtn">RACE AGAIN <small>(Enter / A / tap)</small></button></div>
-<script type="module" src="game.js?v=20261222b"></script>
+<script type="module" src="game.js?v=20261222c"></script>
 </body>
 </html>
