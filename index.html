@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>MX Mayhem</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=20261222d">
+<link rel="stylesheet" href="style.css?v=20261222e">
 </head>
 <body>
 <canvas id="game"></canvas>
@@ -35,6 +35,7 @@
   <div class="logo" aria-label="MX Mayhem"><div class="logoMain"><span class="lmx">MX</span><span class="lmy">MAYHEM</span></div><div class="logoSub">MOTOCROSS MAYHEM</div></div>
   <p id="modeTip" class="sub"></p>
   <div class="modeRow"><button type="button" id="startBtn" class="goBtn">QUICK RACE <small>(Enter / A / tap)</small></button><button type="button" id="meetBtn" class="goBtn">MEETING <small>(M / X / tap)</small></button><button type="button" id="freeBtn" class="goBtn">FREE RIDE <small>(F / B / tap)</small></button></div>
+  <div class="sndRow"><button type="button" id="levelBtn" class="smallBtn"></button></div>
   <table class="keys">
     <tr><th></th><th>KEYBOARD</th><th>CONTROLLER</th><th>PHONE</th></tr>
     <tr><td>Throttle</td><td>W</td><td>RT</td><td>THROTTLE pad</td></tr>
@@ -58,6 +59,6 @@
 <!-- Round 9: the race meeting's screens (programme, results, podium): filled in by src/main.js -->
 <div id="meet" class="screen hidden"><h2 id="meetH"></h2><p id="meetSub" class="sub"></p><div id="meetBody"></div><div class="modeRow"><button type="button" id="meetGo" class="goBtn">CONTINUE</button><button type="button" id="meetMenu" class="smallBtn menuBtn">BACK TO MENU</button></div></div>
 <div id="result" class="screen hidden"><h2>RESULT</h2><table id="resTable"></table><p id="resSub" class="sub"></p><button type="button" id="againBtn" class="goBtn">RACE AGAIN <small>(Enter / A / tap)</small></button></div>
-<script type="module" src="game.js?v=20261222d"></script>
+<script type="module" src="game.js?v=20261222e"></script>
 </body>
 </html>
