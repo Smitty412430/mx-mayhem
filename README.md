@@ -7,6 +7,10 @@
 
 The landing meter shows how well you're lined up for the landing. In the air, left and right only lean and whip the bike; your line is set at the lip. Land square to the slope with the bike straight. Fences and trees are solid.
 
+**Wheelies (race and free ride):** full throttle in a low gear and lean back. A bar shows the front wheel's angle: keep it in the green by easing off lean back and pulling again. Hold lean back too long and you loop out. Let go and the front comes down; the brake drops it quicker.
+
+**Tricks (free ride):** off a big jump, keep leaning back past upright for a backflip (or forward, early and hard, for a front flip) and let go as the bike comes round to the landing. The no-hander takes a hand off the bars in the air: let go of it before you land. Tricks score points, and chaining them without a crash builds a combo. Your best trick, best combo and longest wheelie are saved in this browser.
+
 ## Controls
 
 | | Keyboard | Controller | Phone |
@@ -14,8 +18,11 @@ The landing meter shows how well you're lined up for the landing. In the air, le
 | Throttle | W | RT | THROTTLE pad |
 | Brake | S | LT | BRAKE pad |
 | Steer | A / D (or arrow keys) | Left stick | STEER pad, left / right |
-| In the air: nose down | Up arrow or E | Either stick up | STEER pad, slide up |
-| In the air: nose up | Down arrow or Q | Either stick down | STEER pad, slide down |
+| In the air: nose down (lean forward) | Up arrow or E | Either stick up | STEER pad, slide up |
+| In the air: nose up (lean back) | Down arrow, Q or Shift | Either stick down, or LB | STEER pad, slide down, or WHEELIE |
+| Wheelie (full throttle, lean back) | W + Shift (or Down arrow / Q) | RT + stick back (or LB) | THROTTLE + WHEELIE |
+| Free ride, in the air: flips | keep leaning back (Shift) or forward (E) | stick back / forward | WHEELIE / STEER pad up |
+| Free ride, in the air: no-hander (let go before landing) | H | B | NO-HANDER |
 | Scrub (hold at take-off) | Space | A or RB | - |
 | Camera (chase, rider, trackside) | C | Y | CAMERA |
 | Pause | P | Start | PAUSE |
@@ -26,7 +33,7 @@ The landing meter shows how well you're lined up for the landing. In the air, le
 
 Phones: turn the phone sideways. The game picks a lighter graphics level on phones; G (or the graphics button) changes it.
 
-Your settings (graphics, camera, engine sound, sound on or off) are saved in this browser only.
+Your settings (graphics, camera, engine sound, sound on or off) and your best tricks are saved in this browser only.
 
 ## Credits
 

@@ -109,3 +109,32 @@ body.touch #parkBox { padding: 4px 10px; } body.touch .pkMode { font-size: 16px;
 body.touch #minimap { width: 112px; height: 96px; left: 10px; top: 10px; }
 body.touch #trailTag { top: 52px; font-size: 13px; }
 @media (max-height: 500px) { .logoMain { font-size: 52px; } .logoSub { font-size: 12px; letter-spacing: 6px; } .screen { gap: 8px; } .keys { font-size: 12px; } }
+
+/* Round 8: the wheelie hint bar, the free ride trick box, live trick, grab-the-bars warning, landing popup, phone buttons */
+#wheelieBar { position: absolute; left: 50%; top: 16px; width: 260px; height: 44px; margin-left: -130px; }
+#trickBox { position: absolute; top: 112px; right: 16px; background: rgba(12,14,18,0.72); border-radius: 8px; padding: 6px 12px; text-align: right; font-variant-numeric: tabular-nums; }
+#tbScore { font-size: 18px; font-weight: 900; color: #ff9a4d; letter-spacing: 0.5px; }
+#tbCombo { font-size: 13px; font-weight: 800; color: #ffcf33; }
+#tbBest { font-size: 11px; color: #d8dde6; letter-spacing: 0.5px; }
+body:not(.park) #trickBox, body:not(.park) #trickLive, body:not(.park) #grabWarn, body:not(.park) #trickPop, body:not(.park) #tNoHand { display: none !important; }
+#trickLive { position: absolute; left: 0; right: 0; top: 136px; text-align: center; font-size: 20px; font-weight: 900; font-style: italic; color: #ff9a4d; text-shadow: 0 2px 6px rgba(0,0,0,0.85); }
+#grabWarn { position: absolute; left: 50%; top: 168px; transform: translateX(-50%); padding: 5px 14px; border-radius: 8px; background: #d63a2a; color: #fff; font-size: 18px; font-weight: 900; letter-spacing: 1px; box-shadow: 0 0 12px rgba(214,58,42,0.8); }
+#trickPop { position: absolute; left: 0; right: 0; top: 30%; text-align: center; text-shadow: 0 3px 10px rgba(0,0,0,0.8); }
+#trickPop .tpName { font-size: 30px; font-weight: 900; font-style: italic; letter-spacing: 1px; }
+#trickPop .tpPts { font-size: 22px; font-weight: 900; }
+#trickPop.good .tpName { color: #fff; } #trickPop.good .tpPts { color: #7dff9a; }
+#trickPop.bad .tpName { color: #ff5040; } #trickPop.bad .tpPts { color: #ffcf33; }
+.tHold { position: absolute; border-radius: 22px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 900; font-size: 12px; line-height: 1.1; pointer-events: auto; touch-action: none; border: 2px solid rgba(255,255,255,0.45); }
+.tHold small { display: block; font-size: 8px; font-weight: 800; opacity: 0.8; }
+#tWheelie { right: 30px; bottom: 160px; width: 112px; height: 46px; background: rgba(255,106,19,0.38); }
+#tNoHand { right: 158px; bottom: 116px; width: 104px; height: 42px; background: rgba(80,140,255,0.34); font-size: 11px; }
+#tWheelie.down { background: rgba(255,106,19,0.75); } #tNoHand.down { background: rgba(80,140,255,0.7); }
+body.touch #wheelieBar { top: 52px; width: 200px; height: 38px; margin-left: -100px; }
+body.touch #trickBox { top: 10px; right: auto; left: 132px; padding: 3px 8px; } body.touch #tbScore { font-size: 13px; } body.touch #tbCombo { font-size: 10px; } body.touch #tbBest { font-size: 9px; }
+body.touch #trickLive { top: 116px; font-size: 14px; }
+body.touch #grabWarn { top: 140px; font-size: 13px; }
+body.touch #trickPop { top: 26%; } body.touch #trickPop .tpName { font-size: 18px; } body.touch #trickPop .tpPts { font-size: 15px; }
+/* (Round 8) the "TRAIL AHEAD" banner drops below the wheelie bar / landing meter instead of printing over them */
+body:has(#airMeter:not(.hidden)) #trailTag { top: 108px; }
+body.touch:has(#wheelieBar:not(.hidden)) #trailTag { top: 96px; }
+body.touch:has(#airMeter:not(.hidden)) #trailTag { top: 124px; }

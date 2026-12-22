@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>MX Mayhem</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=20261221a">
+<link rel="stylesheet" href="style.css?v=20261222b">
 </head>
 <body>
 <canvas id="game"></canvas>
@@ -18,6 +18,12 @@
   <div id="meters"><div id="speed"><span id="speedNum">0</span><span class="unit">km/h</span></div></div>
   <div id="airMeter" class="hidden"><div class="airLab">LANDING ANGLE</div><div class="airBar"><div id="airMark"></div></div><div id="airHint"></div><div id="airSide"></div></div>
   <div id="landTag" class="hidden"></div>
+  <!-- Round 8: wheelie hint bar (both modes); free ride trick score, live trick, warning and landing popup -->
+  <canvas id="wheelieBar" class="hidden"></canvas>
+  <div id="trickBox"></div>
+  <div id="trickLive" class="hidden"></div>
+  <div id="grabWarn" class="hidden">&#9888; GRAB THE BARS!</div>
+  <div id="trickPop" class="hidden"></div>
   <!-- Round 7: free ride -->
   <div id="parkBox"><div class="pkMode">FREE RIDE</div><div id="parkWhere"></div><div id="parkAir"></div></div>
   <canvas id="minimap"></canvas>
@@ -34,18 +40,20 @@
     <tr><td>Throttle</td><td>W</td><td>RT</td><td>THROTTLE pad</td></tr>
     <tr><td>Brake</td><td>S</td><td>LT</td><td>BRAKE pad</td></tr>
     <tr><td>Steer</td><td>A / D (or &larr; &rarr;)</td><td>Left stick</td><td>STEER pad, left / right</td></tr>
-    <tr><td>In the air: nose down</td><td>&uarr; or E</td><td>Either stick up</td><td>STEER pad, slide up</td></tr>
-    <tr><td>In the air: nose up</td><td>&darr; or Q</td><td>Either stick down</td><td>STEER pad, slide down</td></tr>
+    <tr><td>In the air: nose down (lean forward)</td><td>&uarr; or E</td><td>Either stick up</td><td>STEER pad, slide up</td></tr>
+    <tr><td>In the air: nose up (lean back)</td><td>&darr;, Q or Shift</td><td>Either stick down, or LB</td><td>STEER pad, slide down, or WHEELIE</td></tr>
+    <tr><td>Wheelie: full throttle + lean back, hold it in the green</td><td>W + Shift (or &darr; / Q)</td><td>RT + stick back (or LB)</td><td>THROTTLE + WHEELIE</td></tr>
+    <tr><td>Free ride, in the air: flips (keep leaning back / forward), no-hander (let go before landing)</td><td>Shift / E, H</td><td>stick, B</td><td>WHEELIE / STEER up, NO-HANDER</td></tr>
     <tr><td>Scrub (hold at take-off)</td><td>Space</td><td>A or RB</td><td>-</td></tr>
     <tr><td>Camera (chase, rider, trackside) / pause / restart</td><td>C / P / R</td><td>Y / Start / X</td><td>buttons</td></tr>
     <tr><td>Free ride: back to the plaza, facing the next trail</td><td>R</td><td>X</td><td>PLAZA</td></tr>
   </table>
-  <p class="tip">Your line is set at the lip: in the air, left / right only lean and whip the bike, they never move it. Land lined up with the slope and with the bike straight (let go and it straightens itself). Fences are solid.</p>
+  <p class="tip">Your line is set at the lip: in the air, left / right only lean and whip the bike, they never move it. Land lined up with the slope and with the bike straight (let go and it straightens itself). Fences are solid. Wheelies: pin the throttle in a low gear and lean back, then feather it to stay in the green. Free ride tricks: off a big jump keep leaning back past upright for a backflip, let go as it comes round; take the hand back before you land.</p>
   <div class="sndRow"><button type="button" class="smallBtn engBtn"></button><button type="button" class="smallBtn sndBtn"></button></div>
   <div id="qualTag"></div>
 </div>
 <div id="pause" class="screen hidden"><h2>PAUSED</h2><button type="button" id="resumeBtn" class="goBtn">CARRY ON <small>(P / Enter)</small></button><button type="button" id="menuBtn" class="smallBtn menuBtn">BACK TO MENU (M / B)</button><div class="sndRow"><button type="button" class="smallBtn engBtn"></button><button type="button" class="smallBtn sndBtn"></button></div><p class="sub">R restarts the race (free ride: back to the plaza) &middot; N sound on / off &middot; V engine sound &middot; G graphics</p></div>
 <div id="result" class="screen hidden"><h2>RESULT</h2><table id="resTable"></table><p id="resSub" class="sub"></p><button type="button" id="againBtn" class="goBtn">RACE AGAIN <small>(Enter / A / tap)</small></button></div>
-<script type="module" src="game.js?v=20261221a"></script>
+<script type="module" src="game.js?v=20261222b"></script>
 </body>
 </html>
